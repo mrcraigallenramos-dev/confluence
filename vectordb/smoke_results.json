@@ -1,0 +1,86 @@
+{
+  "Shattered Spire": [
+    {
+      "id": "chunk-ddef370043c7",
+      "file": "Chapter_3.md",
+      "score": 0.3273
+    },
+    {
+      "id": "chunk-1193d6e9b3c0",
+      "file": "The Shattered Spire.md",
+      "score": 0.3244
+    },
+    {
+      "id": "chunk-f95398246538",
+      "file": "03_The-Efficiency-Heresy.md",
+      "score": 0.2261
+    },
+    {
+      "id": "chunk-009ac0be16de",
+      "file": "Novella_1.1_Blueprint.md",
+      "score": 0.2186
+    },
+    {
+      "id": "chunk-6ec9844cd591",
+      "file": "Novella1.1_forensic_snippets.md",
+      "score": 0.189
+    },
+    {
+      "id": "chunk-1441c450b7ee",
+      "file": "Orven.md",
+      "score": 0.1826
+    },
+    {
+      "id": "chunk-139149587170",
+      "file": "Scribe_Malien.md",
+      "score": 0.1826
+    },
+    {
+      "id": "chunk-d3cc41ae3394",
+      "file": "Selen.md",
+      "score": 0.1826
+    }
+  ],
+  "Vitaflow Rot tether": [
+    {
+      "id": "chunk-b860e4737c80",
+      "file": "Chapter4_OneLastTime.md",
+      "score": 0.4082
+    },
+    {
+      "id": "chunk-dce081e755b8",
+      "file": "Vitaflow Merchants.md",
+      "score": 0.2801
+    },
+    {
+      "id": "chunk-b0e0c023cd3e",
+      "file": "Soul_Bonding.md",
+      "score": 0.2007
+    },
+    {
+      "id": "chunk-280dff0e5ac8",
+      "file": "Vitaflow.md",
+      "score": 0.1908
+    },
+    {
+      "id": "chunk-be6da2fa4299",
+      "file": "Soul_Resonance.md",
+      "score": 0.1718
+    },
+    {
+      "id": "chunk-8f37f92772f4",
+      "file": "InterludeA_Mobel_Slate.md",
+      "score": 0.165
+    },
+    {
+      "id": "chunk-413cfb648d87",
+      "file": "Worker Colonies.md",
+      "score": 0.1601
+    },
+    {
+      "id": "chunk-34b628eadaeb",
+      "file": "Divine_Principles.md",
+      "score": 0.1588
+    }
+  ]
+}

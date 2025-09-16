@@ -1,0 +1,109 @@
+{
+  "generated_at": "2025-09-14T19:58:30.904318Z",
+  "nodes": [
+    {
+      "id": 0,
+      "name": "Key Characters",
+      "category": "character"
+    },
+    {
+      "id": 1,
+      "name": "Characters",
+      "category": "character"
+    },
+    {
+      "id": 2,
+      "name": "Characters",
+      "category": "character"
+    },
+    {
+      "id": 3,
+      "name": "Notes",
+      "category": "character"
+    },
+    {
+      "id": 4,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 5,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 6,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 7,
+      "name": "Notes",
+      "category": "character"
+    },
+    {
+      "id": 8,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 9,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 10,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 11,
+      "name": "Character Arc (The Long Con)",
+      "category": "character"
+    },
+    {
+      "id": 12,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 13,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 14,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 15,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 16,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 17,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 18,
+      "name": "Character Arc",
+      "category": "character"
+    },
+    {
+      "id": 19,
+      "name": "Character Arc",
+      "category": "character"
+    }
+  ],
+  "edges": [],
+  "meta": {
+    "edge_mean_weight": 0
+  }
+}

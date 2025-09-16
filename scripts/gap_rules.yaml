@@ -1,0 +1,56 @@
+{
+  "weights": {
+    "characters": 3.0,
+    "magic": 2.5,
+    "locations": 2.0,
+    "events": 1.5,
+    "scenes": 1.2,
+    "misc": 0.8
+  },
+  "checklists": {
+    "characters": [
+      "name",
+      "age",
+      "core_trauma",
+      "emotional_arc",
+      "appearances",
+      "arc_beats_1",
+      "arc_beats_2",
+      "arc_beats_3",
+      "voice",
+      "goals",
+      "flaws"
+    ],
+    "locations": [
+      "environment",
+      "culture",
+      "notable_landmarks",
+      "roles_in_novellas",
+      "history",
+      "sensory_palette"
+    ],
+    "magic": [
+      "rules",
+      "costs",
+      "famous_examples",
+      "sensory_descriptors",
+      "limits",
+      "risks"
+    ],
+    "scenes": [
+      "objective",
+      "beats",
+      "emotional_focus",
+      "characters_involved",
+      "stakes",
+      "setting"
+    ],
+    "events": [
+      "date_or_era",
+      "summary",
+      "key_participants",
+      "consequences",
+      "precedents"
+    ]
+  }
+}

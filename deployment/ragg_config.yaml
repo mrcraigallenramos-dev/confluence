@@ -1,0 +1,20 @@
+# Retrieval & RAG Config
+version: 1
+retrieval:
+  k: 8
+  rerank: cosine
+  filters:
+    novella_proximity: true   # prefer chunks with matching novella_id if present
+    tags_any: ["magic_cost","grief","betrayal","awe","dread"]
+context:
+  max_tokens: 2800
+  include:
+    - "characters:*"
+    - "scenes:*"
+    - "magic:*"
+  provenance: required
+generation:
+  style_guide: "styles/tone_guide.md"
+  rules:
+    - "Always state the magic cost in or near the scene using concrete sensory detail."
+    - "Maintain continuity with canonical IDs (novella-*, character names)."
